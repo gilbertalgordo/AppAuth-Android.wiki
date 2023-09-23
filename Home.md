@@ -4,3 +4,6 @@ Welcome to the AppAuth-Android wiki!
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/AppAuth-Android/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/AppAuth-Android/actions/workflows/pages/pages-build-deployment)
 
+[![CodeQL](https://github.com/gilbertalgordo/AppAuth-Android/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/AppAuth-Android/actions/workflows/github-code-scanning/codeql)
+
+
